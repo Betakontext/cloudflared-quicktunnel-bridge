@@ -351,7 +351,7 @@ try {
                 )
             }
 
-            Write-Log "ComfyUI responds at http://127.0.0.1:$Port."
+            Write-Log "ComfyUI responds at http://$Listen:$Port."
             $exitCode = 0
         }
         finally {
